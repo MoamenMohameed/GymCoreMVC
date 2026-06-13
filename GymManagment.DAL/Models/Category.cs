@@ -1,0 +1,9 @@
+﻿namespace GymManagmaent.PL.Models
+{
+    public class Category:BaseEntity
+
+    {
+        public string CategoryName { get; set; } = default!;
+
+    }
+}
